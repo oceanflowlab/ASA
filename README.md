@@ -304,6 +304,7 @@ Activate `asa-mrt`.
 For complete model training from scratch, you can run following commands,
 
 ```bash
+cd ./daod 
 ./configs/def-detr-base/voc2clip/all.sh
 ## for VOC2water
 ./configs/def-detr-base/voc2water/all.sh
