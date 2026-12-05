@@ -370,6 +370,11 @@ We provide trained model checkpoint for each benchmark below, download MRT + ASA
 
 <a id="acknowledgements"></a>
 
+## Citation 
+``
+bibtex
+``
+
 ## 🙏 Acknowledgements
 
 This code builds on [MRT](https://github.com/JeremyZhao1998/MRT-release), [Deformable DETR](https://github.com/fundamentalvision/Deformable-DETR), and [Diffusers](https://github.com/huggingface/diffusers), and uses Stable Diffusion 3.5 Medium for image generation. We thank their authors and maintainers.
