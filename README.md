@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Appearance and Structure-aligned<br>Image Generation For Domain Adaptation Object Detection</h1>
+<h1>Appearance and Structure-aligned<br>Image Generation For Domain Adaptative Object Detection</h1>
 
 <h3>AAAI2027</h3>
 
