@@ -1,0 +1,14 @@
+# Python >=3.10; keep separate from the older MRT environment.
+# Versions read from the original inpaintda environment with importlib.metadata.
+# Install the CUDA build of torch for your host; +cu118 was the original build.
+torch==2.4.0
+diffusers==0.31.0
+transformers==4.47.0
+accelerate==1.2.1
+sentencepiece==0.2.0
+protobuf==5.29.2
+safetensors==0.5.1
+Pillow==10.2.0
+numpy==1.26.3
+# Original 8-bit T5 loading path.
+bitsandbytes==0.45.0
